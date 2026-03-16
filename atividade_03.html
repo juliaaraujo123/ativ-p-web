@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>loja</title>
+</head>
+<body>
+    <script>
+let preco = Number(prompt("preço do produto:"));
+let desconto = preco*0.10;
+let avista = preco-desconto;
+let parcela = preco / 3;
+alert("preço: " + preco.toFixed(2) +
+    "à vista: " + avista.toFixed(2) +
+    "ou 3x de: " + parcela.toFixed(2));
+    </script>
+</body>
+</html>
